@@ -2,6 +2,10 @@
 
 A machine learning application that predicts loan default risk using applicant and loan features. Built with scikit-learn and deployed with Streamlit on Hugging Face Spaces.
 
+## 🌐 Live Demo
+
+**Try the app live:** [https://huggingface.co/spaces/firebow-in/credit-risk-predictor](https://huggingface.co/spaces/firebow-in/credit-risk-predictor)
+
 ## 📋 Table of Contents
 
 - [Project Overview](#project-overview)
@@ -204,6 +208,8 @@ The app will automatically open in your browser at `http://localhost:8501`
    - Hugging Face automatically builds and deploys
    - Check "Logs" tab for any errors
    - Once built, your app is live at: `https://huggingface.co/spaces/YOUR_USERNAME/credit-risk-predictor`
+
+**Example:** Check out the live deployment at [https://huggingface.co/spaces/firebow-in/credit-risk-predictor](https://huggingface.co/spaces/firebow-in/credit-risk-predictor)
 
 ### Method 2: Using Git (Advanced)
 
